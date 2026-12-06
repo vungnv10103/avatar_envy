@@ -17,11 +17,11 @@ function loadText() {
         });
 }
 
-fetch("README.md")
+fetch("https://envyh.github.io/avatar-site-github/README.md")
     .then(response => response.text())
     .then(text => document.getElementById("readme").innerHTML = marked.parse(text))
     .catch(() => document.getElementById("readme").textContent = "Failed to load README.md");
-fetch("CHANGELOG.md")
+fetch("https://envyh.github.io/avatar-site-github/CHANGELOG.md")
     .then(response => response.text())
     .then(text => document.getElementById("changelog").innerHTML = marked.parse(text))
     .catch(() => document.getElementById("changelog").textContent = "Failed to load CHANGELOG.md");
